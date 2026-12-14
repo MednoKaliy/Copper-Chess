@@ -1,0 +1,15 @@
+{
+  "name": "copper-chess",
+  "version": "1.0.0",
+  "description": "Copper Chess — онлайн-сервер лобби",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
